@@ -30,6 +30,11 @@ Peak RAM: ~650-800 MB — well under the 2GB budget.
 
 ---
 
+## Download the Apk file:
+- **<a href="https://github.com/vinaytz/ProjectCharlie/releases/tag/app">Click Here</a>**
+
+  OR
+
 ## Quick Start
 
 ### Prerequisites
