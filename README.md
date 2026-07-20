@@ -190,6 +190,4 @@ The first LLM inference after model load takes a few seconds longer (mmap cold p
 ---
 
 ## License
-
-MIT — do whatever you want with it, soldier.
-# ProjectCharlie
+MIT — do whatever you want with it, soldier.  
