@@ -2,7 +2,7 @@
 
 **100% Offline, Voice-Activated AI Memory Assistant for Android**
 
-Built for Samsung Galaxy M15 5G (6GB RAM / 2GB app budget). Zero cloud APIs. Zero internet.
+Built for Samsung Galaxy M15 5G or similar (6GB RAM / 2GB app budget). Zero cloud APIs. Zero internet.
 
 ---
 
